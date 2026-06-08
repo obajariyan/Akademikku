@@ -1,0 +1,6 @@
+{
+  "name": "AkademikKu",
+  "description": "Student Academic Management Web App with Google Authentication via Firebase Auth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
